@@ -12,4 +12,6 @@ This project only hosts the TESTNET wallet downloads for the Latens v0.10 public
 - How to join, faucet and game: https://latensnetwork.com/testnet
 - Security problems: email support@latensnetwork.com privately, don't post them.
 
-The v0.10 wallet source code is not in this project. Unaudited test software. The test network may be reset at any time.
+The v0.10 source code is on the `v0.10-testnet` branch of the main project: https://github.com/latensnetwork/latens/tree/v0.10-testnet
+
+Unaudited test software. The test network may be reset at any time.
